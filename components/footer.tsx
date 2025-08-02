@@ -10,15 +10,30 @@ export function Footer() {
           </div>
           
           <div className="flex items-center space-x-6">
-            <a href="#" className="flex flex-col items-center text-stone-400 hover:text-stone-200 transition-colors">
+            <a 
+              href="https://t.me/bricksfinance_eth" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="flex flex-col items-center text-stone-400 hover:text-stone-200 transition-colors"
+            >
               <MessageSquare className="w-5 h-5 mb-1" />
               <span className="text-sm">Telegram</span>
             </a>
-            <a href="#" className="flex flex-col items-center text-stone-400 hover:text-stone-200 transition-colors">
+            <a 
+              href="https://x.com/bricksfinance" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="flex flex-col items-center text-stone-400 hover:text-stone-200 transition-colors"
+            >
               <Globe className="w-5 h-5 mb-1" />
               <span className="text-sm">X</span>
             </a>
-            <a href="#" className="flex flex-col items-center text-stone-400 hover:text-stone-200 transition-colors">
+            <a 
+              href="https://bricksfi.gitbook.io/bricksfi/" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="flex flex-col items-center text-stone-400 hover:text-stone-200 transition-colors"
+            >
               <BookOpen className="w-5 h-5 mb-1" />
               <span className="text-sm">Docs</span>
             </a>

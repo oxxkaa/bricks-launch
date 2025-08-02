@@ -23,9 +23,6 @@ export function RainbowProvider({ children }: RainbowProviderProps) {
           })}
           showRecentTransactions={true}
           modalSize="compact"
-          // Masquer le sélecteur de réseau
-          chains={config.chains}
-          initialChain={config.chains[0]}
         >
           {children}
         </RainbowKitProvider>
